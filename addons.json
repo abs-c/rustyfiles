@@ -1261,6 +1261,35 @@
         "https://raw.githubusercontent.com/zaremohammadtaha-hub/rustytouchpad/v0.4.0/assets/launcher-appearance.png",
         "https://raw.githubusercontent.com/zaremohammadtaha-hub/rustytouchpad/v0.4.0/assets/hud-volume.png"
       ]
+    },
+    {
+      "id": "heterosearch",
+      "name": "HeteroSearch",
+      "version": "0.1.1",
+      "license": "MIT",
+      "source": "https://github.com/abs-c/heterosearch",
+      "by": "community",
+      "author": "abs-c",
+      "experimental": true,
+      "uninstall": "--uninstall",
+      "icon": "https://raw.githubusercontent.com/abs-c/heterosearch/main/assets/heterosearch-256.png",
+      "files": {
+        "x64": {
+          "url": "https://github.com/abs-c/heterosearch/releases/download/v0.1.1/heterosearch-0.1.1-x64.zip",
+          "sha256": "fee360b9d0c68814f55415bcbafbeade6d611befe31b92dedba703486490ce16",
+          "size": 35163709
+        }
+      },
+      "summary": "Search with pinyin, correct typos and convert units in an extended HyperSearch.",
+      "description": "Search files, apps and browser bookmarks using the rustyfiles index and your own search shortcuts. HeteroSearch reads rustyfiles settings without changing them. It follows look.json as it changes and uses launch options and system defaults if no usable file is available at startup. With the calculator enabled, it requests daily exchange rates from the European Central Bank every six hours. It sends no search terms to the bank. Opening a web search passes the query to your browser and search provider.",
+      "usage": "Install it, then open it from the Start menu; it answers to the search shortcut configured in rustyfiles. Open in the store shows the search window; press Ctrl+, in the search box, or run heterosearch.exe --settings, for its settings. Settings live in %APPDATA%\\rustyfiles\\heterosearch-settings.json. Remove it from the store, or run heterosearch.exe --uninstall and delete %LOCALAPPDATA%\\rustyfiles-addons\\heterosearch; the settings and history files stay until you delete them.",
+      "locales": {
+        "zh-Hans": {
+          "summary": "在扩展版 HyperSearch 中使用拼音搜索、容错匹配和单位换算。",
+          "description": "搜索文件、应用和浏览器书签，使用 rustyfiles 索引和自定义搜索快捷键。只读 rustyfiles 设置，实时跟随 look.json，启动时没有可用的外观文件则使用启动参数和系统默认值。启用计算器时每六小时向欧洲央行请求每日汇率，不向银行发送搜索词。打开网页搜索时，搜索词会交给浏览器和搜索服务商。",
+          "usage": "安装后从开始菜单打开，它响应 rustyfiles 里配置的搜索快捷键。商店里的「打开」会显示搜索窗口；按搜索框里的 Ctrl+, 或运行 heterosearch.exe --settings 进入设置。设置位于 %APPDATA%\\rustyfiles\\heterosearch-settings.json。卸载：在商店点「移除」，或运行 heterosearch.exe --uninstall 后删除 %LOCALAPPDATA%\\rustyfiles-addons\\heterosearch；设置与历史文件会保留，可自行删除。"
+        }
+      }
     }
   ]
 }
